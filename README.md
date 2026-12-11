@@ -1,6 +1,6 @@
 # Lv117 👋
 
-<p><img src="https://media.tenor.com/czEjkjdq73EAAAAj/%E6%9C%88%E8%96%AA%E5%96%B5-%E6%92%B8%E7%8C%AB.gif" align="right" width="160" height="160" alt="Yuexin Meow at a computer">I’m a software engineering undergraduate at Shandong University.<br>
+<p><img src="https://media.tenor.com/czEjkjdq73EAAAAj/%E6%9C%88%E8%96%AA%E5%96%B5-%E6%92%B8%E7%8C%AB.gif" align="right" width="188" height="188" alt="Yuexin Meow at a computer">I’m a software engineering undergraduate at Shandong University.<br>
 I’m interested in software development and AI research.</p>
 
 I’m currently studying deep learning.
