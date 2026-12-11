@@ -7,7 +7,7 @@ I’m currently studying deep learning.
 
 🐾 Happy to swap notes and learn together.
 
-**Languages:** C++, Java, Go, C#, SQL<br>
+**Languages:** C++, Java, Go, C#, Python, SQL<br>
 **Tools:** Qt, Spring Boot, Unity, MySQL, PostgreSQL<br>
 **Email:** [lv_yuetong@mail.sdu.edu.cn](mailto:lv_yuetong@mail.sdu.edu.cn)
 
